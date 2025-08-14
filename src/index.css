@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #fdfcfd;
+  color: #2c2c2c;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Poppins", sans-serif;
+}
+
+.note-card {
+  background-color: #fff8e7;
+  border: 1px solid #e0e0e0;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #ffb300;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #ff7043;
+}
